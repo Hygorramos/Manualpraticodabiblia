@@ -237,7 +237,7 @@ footer p{margin:4px 0}
         <li>24 capítulos com curiosidades, resumo, perguntas e exercícios</li>
         <li><span><b class="gold">Bônus:</b> ebook História da Igreja, de presente</span></li>
       </ul>
-      <div class="rv"><a class="btn buy pulse" href="https://pay.hotmart.com/I108588769P?off=9mfuin7g">Quero o meu por <span class="js-price">R$ 19,90</span> <span class="arr">→</span></a>
+      <div class="rv"><a class="btn buy pulse" href="https://pay.hotmart.com/I108588769P?off=9mfuin7g">Quero o meu por <span class="js-price">R$ 47,90</span> <span class="arr">→</span></a>
       <p class="micro">PDF com acesso imediato · Garantia de 7 dias</p></div>
     </div>
     <div class="phone-wrap">
@@ -266,10 +266,10 @@ footer p{margin:4px 0}
     <p class="lead rv">O Manual Prático da Bíblia organiza em um só lugar o que normalmente está espalhado em vários livros de teologia: a origem das Escrituras, a formação do cânon, os manuscritos, as traduções, um resumo de cada livro e um passo a passo para estudar sozinho ou em grupo.</p>
     <p class="lead rv">Cada capítulo foi pensado para ser lido com a Bíblia aberta, e termina com um exercício para você colocar em prática o que aprendeu.</p>
     <div class="stats rv" id="stats">
-      <div class="stat"><b data-n="160">0</b><span>páginas</span></div>
-      <div class="stat"><b data-n="66">0</b><span>fichas de livros</span></div>
-      <div class="stat"><b data-n="24">0</b><span>capítulos</span></div>
-      <div class="stat"><b data-n="30">0</b><span>questões na prova final</span></div>
+      <div class="stat"><b data-n="160">160</b><span>páginas</span></div>
+      <div class="stat"><b data-n="66">66</b><span>fichas de livros</span></div>
+      <div class="stat"><b data-n="24">24</b><span>capítulos</span></div>
+      <div class="stat"><b data-n="30">30</b><span>questões na prova final</span></div>
     </div>
   </div>
 </div></section>
@@ -370,7 +370,7 @@ footer p{margin:4px 0}
 <section class="band alt final"><div class="wrap">
   <h2 class="rv">Comece hoje a <span class="gold">entender a Bíblia</span></h2>
   <p class="lead rv">Leve o manual completo e o ebook História da Igreja de presente.</p>
-  <div class="rv"><a class="btn buy pulse" href="https://pay.hotmart.com/I108588769P?off=9mfuin7g">Quero o meu por <span class="js-price">R$ 19,90</span> <span class="arr">→</span></a>
+  <div class="rv"><a class="btn buy pulse" href="https://pay.hotmart.com/I108588769P?off=9mfuin7g">Quero o meu por <span class="js-price">R$ 47,90</span> <span class="arr">→</span></a>
   <p class="micro">PDF com acesso imediato · Garantia de 7 dias</p></div>
 </div></section>
 
@@ -380,7 +380,7 @@ footer p{margin:4px 0}
 </div></footer>
 
 <div class="sticky" id="sticky">
-  <div class="p"><span class="js-price">R$ 19,90</span><small>+ bônus História da Igreja</small></div>
+  <div class="p"><span class="js-price">R$ 47,90</span><small>+ bônus História da Igreja</small></div>
   <a class="btn buy" href="https://pay.hotmart.com/I108588769P?off=9mfuin7g">Comprar</a>
 </div>
 <div class="lb" id="lb" role="dialog" aria-label="Página ampliada"><img id="lbimg" alt=""></div>
@@ -390,7 +390,7 @@ footer p{margin:4px 0}
 /* ===== CONFIGURAÇÃO: edite aqui ===== */
 const CONFIG = {
   checkoutUrl: "https://pay.hotmart.com/I108588769P?off=9mfuin7g",   // link do checkout da Hotmart
-  preco: 19.90,      // preço exibido na página
+  preco: 47.90,      // preço exibido na página
   metaPixelId: "1044487651821790",   // ID do Pixel do Meta
   bio: "Hygor Ramos escreveu este manual para quem quer estudar a Bíblia com clareza e método, reunindo em linguagem simples o que normalmente está espalhado em vários livros de teologia."
 };
@@ -538,7 +538,7 @@ try {
 } catch (e) {}
 document.querySelectorAll("a.buy").forEach(a => {
   if (url) { a.href = url; a.rel = "noopener"; }
-  a.addEventListener("click", () => { try { window.fbq && fbq("trackCustom", "CliqueComprar", {value: CONFIG.preco, currency: "BRL"}); } catch (e) {} });
+  a.addEventListener("click", () => { try { if (window.fbq) { fbq("track", "InitiateCheckout", {value: CONFIG.preco, currency: "BRL"}); fbq("trackCustom", "CliqueComprar", {value: CONFIG.preco, currency: "BRL"}); } } catch (e) {} });
 });
 if (CONFIG.metaPixelId) {
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
